@@ -5,4 +5,4 @@
 
 ลิ้งเว็บไซต์ สมัครอบรม : https://week05-2wt6.netlify.app
 
-[Screenshot 2026-11-29 181256.png](https://github.com/Chirs69143826/Week05/blob/main/Screenshot%202026-11-29%20181256.png)
+![image_url](https://github.com/Chirs69143826/Week05/blob/main/Screenshot%202026-11-29%20181256.png)
