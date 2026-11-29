@@ -11,6 +11,7 @@
 <body>
     <form action="Login.php" method="get">
         ฟอร์มสมัครเข้าร่วมอบรม<br><br>
+        
     ชื่อ : <input type="text" name="user" id="user" required><br>
     หมายเลขโทรศัพ : <input type="text" name="number" id="number" required><br>
     อีเมล : <input type="password" name="passs" id="passs"><br>
@@ -25,8 +26,18 @@
     <br>วันเข้าร่วมรอบอมรม :<br>
     <input type="radio" name="day" id="day" value="1"> รอบที่1 (5/2/2570)<br>
     <input type="radio" name="day" id="day" value="0"> รอบที่2 (10/2/2570)<br><br>
+
+    <label>
+         <input type="checkbox" name="topping" value="cheese" checked> ชีส
+    </label>
+     <label>
+         <input type="checkbox" name="topping" value="bacon"> เบคอน
+    </label>
+
     <input type="submit" value="ส่งข้อมูล">
     <input type="reset" value="ล้างข้อมูล">
+
+
 
     </form>
 </body>
