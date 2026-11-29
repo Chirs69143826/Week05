@@ -9,17 +9,19 @@
     <script src='main.js'></script>
 </head>
 <body>
-    <table border="1">
-        <tr>
-            <td>รหัสนักศึกษา</td>
-            <td>ชื่อ</td>
-            <td>สกุล</td>
-        </tr>
-        <tr>
-            <td>69143826</td>
-            <td>ชาคริส</td>
-            <td>พงศ์วรกิจ</td>
-        </tr>
-    </table>
+    <form action="Login.php" method="get">
+    รหัสประจำตัว : <input type="text" name="user" id="user" required><br>
+    รหัสผ่าน : <input type="password" name="passs" id="passs"><br>
+    <select name="nation" id="nation">
+        <option value="th">ไทย</option>
+        <option value="en">อังกฤษ</option>
+    </select>
+    เพศ :
+    <input type="radio" name="Sex" id="Sex" value="1"> ชาย
+    <input type="radio" name="Sex" id="Sex" value="0"> หญิง<br><br>
+    <input type="submit" value="ส่งข้อมูล">
+    <input type="reset" value="ล้างข้อมูล">
+
+    </form>
 </body>
 </html>
